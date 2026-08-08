@@ -8,6 +8,13 @@ Windows 版内置的更新器只认发布清单里的 `url` 字段，于是会�
 
 **与 Mirofish / Mirasim 官方无关，自用工具。**
 
+## 下载
+
+[**mirasim-update.exe**](https://github.com/Adularia-Z/mirasim-win-updater/releases/latest) —— 单文件，双击即用，无需安装 Node 或 7-Zip。
+
+未签名（原因见「自己构建」一节），SmartScreen 首次运行可能提示；介意的话可以自己构建，
+两条命令的事。
+
 ## 它做什么
 
 ```
