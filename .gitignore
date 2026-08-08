@@ -1,0 +1,8 @@
+# 构建时拉取的第三方二进制，不入版本库
+vendor/
+
+# 构建产物
+dist/
+build/.cache/
+build/sea-prep.blob
+build/sea-config.generated.json
